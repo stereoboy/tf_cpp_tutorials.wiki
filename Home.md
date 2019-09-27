@@ -1,4 +1,6 @@
 # References
+## Cpp setups for Opencv + Tensorflow
+* https://jacobgil.github.io/deeplearning/tensorflow-cpp 
 ## Related Isseues
 * Running inference with TensorRT optimized protobuf using C++ API
   * https://github.com/tensorflow/tensorflow/issues/22005
